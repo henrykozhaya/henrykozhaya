@@ -19,67 +19,50 @@
 - **Data & process improvement:** SQL; MySQL; Microsoft SQL Server; Oracle Database; database management; BPM; workflow automation; business process improvement; system integration
 - **Education & mentorship:** University teaching; curriculum and assessment design; technical mentoring; knowledge sharing
 
-## Professional experience
 
-### XM (Trading Point) · Limassol, Cyprus · Full-time · Remote
+## Professional Experience
 
-**Senior Technical Project Manager** · July 2024 – Present  
-**Technical Project Manager** · July 2021 – June 2024  
+### Career Journey
 
-- Lead multiple medium-to-large-scale enterprise IT infrastructure projects, managing scope, milestones, dependencies and delivery timelines.
-- Coordinate cross-functional teams across systems engineering, DevOps, information security, database administration, development and product ownership.
-- Lead infrastructure modernization and on-premises-to-AWS migration initiatives, including application migrations to Amazon EKS and database migrations to AWS-managed services.
-- Coordinate infrastructure security enhancements, including service-to-service authorization and VLAN segregation, and cross-functional data platform initiatives.
-- Introduced Agile delivery practices, including Scrum and Kanban, within infrastructure teams to strengthen collaboration, transparency and continuous improvement.
-- Align project priorities with business objectives and management direction; manage risks, dependencies, governance, reporting and stakeholder communications.
-- Support junior Technical Project Managers through mentoring and delegation, and participate in recruitment and hiring activities.
+#### XM (Trading Point)
+*Limassol, Cyprus · Full-time · Remote*
 
-### Cnam · Beirut, Lebanon · Part-time · Hybrid
+- **Senior Technical Project Manager**  
+  July 2024 – Present
+- **Technical Project Manager**  
+  July 2021 – June 2024
 
-**University Lecturer** · November 2018 – Present  
+#### Creditbank SAL
+*Beirut, Lebanon · Full-time · On-site*
 
-- Have taught more than 100 students in programming, web development and relational database management, including JavaScript, PHP, SQL and MySQL.
-- Design course materials, practical exercises and examinations; help students develop analytical thinking, problem-solving and programming skills.
-- Connect academic concepts with practical software engineering and encourage continuous learning.
+- **Software Development Team Lead**  
+  April 2018 – June 2021
+- **Software Developer**  
+  January 2015 – March 2018
+- **System Administrator**  
+  December 2012 – December 2014
 
-### Logic Empower · Beirut, Lebanon · Part-time · Remote
+#### Saint Louise School
+*Ajaltoun, Lebanon · Full-time · On-site*
 
-**Founder & Business Owner** · June 2015 – Present  
+- **Information Technology Officer**  
+  October 2008 – November 2012
 
-- Oversee a technology business providing domain registration, shared hosting, VPS, email hosting, web development and e-commerce solutions.
-- Manage hosting infrastructure, website availability, performance and security; implement Cloudflare DNS, WAF/security rules, SSL/TLS, caching and API integrations.
-- Apply scripting, automation and system integration to improve operations and technology service delivery; manage client requirements and technical consulting.
+### Parallel Professional Activities
 
-### Creditbank SAL · Beirut, Lebanon · Full-time · On-site
+#### Cnam
+*Beirut, Lebanon · Part-time · Hybrid*
 
-**Software Development Team Lead** · April 2018 – June 2021  
+- **University Lecturer**  
+  November 2018 – Present
 
-- Led software development teams and managed multiple concurrent in-house web development and core banking integration projects.
-- Planned delivery, delegated responsibilities, monitored team performance and provided structured feedback and mentoring.
-- Coordinated business stakeholders, IT teams and external vendors; managed delivery documentation, risks and process improvements.
+#### Logic Empower
+*Beirut, Lebanon · Part-time · Remote*
 
-### Creditbank SAL · Beirut, Lebanon · Full-time · On-site
+- **Founder & Business Owner**  
+  June 2015 – Present
 
-**Software Developer** · January 2015 – March 2018  
 
-- Designed, developed and maintained PHP web applications and relational database solutions; integrated systems using REST APIs and Python.
-- Contributed to business process management (BPM) and workflow automation initiatives.
-- Led migration to a new Enterprise Content Management (ECM) platform with zero data loss.
-
-### Creditbank SAL · Beirut, Lebanon · Full-time · On-site
-
-**System Administrator** · December 2012 – December 2014  
-
-- Administered enterprise IT systems, VMware virtualization, Active Directory, Microsoft Exchange and Microsoft SQL Server.
-- Managed Palo Alto firewalls and ESET Endpoint Protection; contributed to IT security compliance, reliability and troubleshooting.
-
-### Saint Louise School · Ajaltoun, Lebanon · Full-time · On-site
-
-**Information Technology Officer** · October 2008 – November 2012  
-
-- Managed school IT infrastructure, systems, networks and technology resources; supported in-house applications and end users.
-- Administered virtualized environments, Active Directory, Microsoft SQL Server and Microsoft productivity tools.
-- Deployed interactive classroom technology, trained teaching staff and taught Microsoft Office and networking fundamentals.
 
 ## Education
 
