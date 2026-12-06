@@ -14,7 +14,7 @@
 ## Technical expertise
 
 - **Technology leadership & project delivery:** Technical project management; cross-functional team leadership; project governance; stakeholder, risk and dependency management; Agile, Scrum, Kanban; Jira, Confluence, Microsoft Project
-- **Infrastructure & cloud:** Enterprise IT infrastructure; AWS migration project delivery (Amazon EKS and AWS-managed database services); Cloudflare; Terraform (limited exposure); Linux; VMware; DNS; domain registration; shared hosting; VPS; email hosting; WAF; SSL/TLS; caching; Microsoft 365; Google Workspace; Active Directory; Microsoft Exchange
+- **Infrastructure & cloud:** Enterprise IT infrastructure; AWS migration project delivery; Cloudflare; Terraform (limited exposure); Linux; VMware; DNS; domain registration; shared hosting; VPS; email hosting; WAF; SSL/TLS; caching; Microsoft 365; Google Workspace; Active Directory; Microsoft Exchange
 - **Software engineering & integration:** PHP; JavaScript; Laravel; WordPress; WooCommerce; REST APIs; Python and Java (working knowledge); Git; GitHub
 - **Data & process improvement:** SQL; MySQL; Microsoft SQL Server; Oracle Database; database management; BPM; workflow automation; business process improvement; system integration
 - **Education & mentorship:** University teaching; curriculum and assessment design; technical mentoring; knowledge sharing
