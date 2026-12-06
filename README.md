@@ -77,6 +77,12 @@ Credential ID 2114845
 
 [![PMP Certified](https://img.shields.io/badge/PMP-Certified-blue?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/badges/9579cd52-e604-4ab1-9a71-0acdc32806f0/public_url)
 
+Vjal Institute - Vjal 10 Week Coaching Program - issued November 30, 2026.
+
+Credential ID: nzvc8u5mc8
+
+[![Vjal Institute - 10 Week Coaching Program](https://img.shields.io/badge/Vjal_Institute-10_Week_Coaching_Program-purple?style=for-the-badge)](https://learn.vjal.ai/certificates/nzvc8u5mc8 "Issued November 30, 2026 | Credential ID: nzvc8u5mc8")
+
 ## Languages
 
 Arabic — Native proficiency; English and French — Professional working proficiency.
